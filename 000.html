@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learn English Vocabulary</title>
+
+    <meta name="description" content="Learn English vocabulary easily with modern design and interactive resources. Improve your English every day.">
+
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --secondary: #6366f1;
+            --background: #0f172a;
+            --card: #111827;
+            --text: #e5e7eb;
+            --muted: #9ca3af;
+            --accent: #22d3ee;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--background), #020617);
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .card {
+            background: linear-gradient(180deg, var(--card), #020617);
+            border-radius: 20px;
+            padding: 50px 40px;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: var(--muted);
+            margin-bottom: 40px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 45px;
+        }
+
+        .feature {
+            background: rgba(255,255,255,0.03);
+            border-radius: 14px;
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .feature h3 {
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .cta {
+            margin-top: 30px;
+        }
+
+        .cta a {
+            display: inline-block;
+            padding: 16px 36px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            box-shadow: 0 15px 40px rgba(79,70,229,0.5);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .cta a:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 60px rgba(99,102,241,0.7);
+        }
+
+        footer {
+            margin-top: 35px;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            .card {
+                padding: 35px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Learn English Smarter</h1>
+        <p class="subtitle">
+            Build your vocabulary, improve your confidence, and master English one word at a time.
+        </p>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Daily Vocabulary</h3>
+                <p>Learn powerful English words used in real-life conversations and media.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Smart Learning</h3>
+                <p>Memorize words faster using spaced repetition and visual memory.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Practice Anywhere</h3>
+                <p>Access your vocabulary on mobile, tablet, or desktop anytime.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Boost Your Skills</h3>
+                <p>Improve reading, writing, listening, and speaking together.</p>
+            </div>
+        </div>
+
+        <div class="cta">
+            <a href="https://quizlet.com/join/TkzgqWyA2?i=5aihqg&x=1bqt" target="_blank" rel="noopener noreferrer">
+                Start Learning 
+            </a>
+        </div>
+
+        <footer>
+            © 2025 • Learn English • Simple, Secure, Effective
+        </footer>
+    </div>
+</div>
+
+</body>
+</html>
